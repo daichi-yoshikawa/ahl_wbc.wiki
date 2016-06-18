@@ -8,4 +8,5 @@ If you use this framework,
 * you can easily control robots with many joints (See video clips below!)
 * you can add force control with the same framework
 * you don't need inverse kinematics
+
 Reference : [The operational space framework](http://cs.stanford.edu/group/manips/publications/pdfs/Khatib_1993_JSME.pdf)
