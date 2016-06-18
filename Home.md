@@ -22,9 +22,14 @@ Reference : [The operational space framework](http://cs.stanford.edu/group/manip
 * samples/ahl_youbot_description : Contain urdf description of YouBot
 * samples/ahl_pr2_description : Contain urdf description of PR2
 * samples/ahl_red_arm : Contain sdf description of original red arm
-* samples/ahl_robot_samples : Provide Gazebo simulation using the above robot models and ahl_wbc
+* samples/ahl_robot_samples : Provide Gazebo simulation using the above models and ahl_wbc
 
 ## How does it work ?
+As mentioned above, ahl_wbc's main feature is to compute a set of desired joint angle/torque, give desired position/orientation of fingertip.
+
+Cool thing is that an arbitrary open-chain manipulator/mobile-manipulator is supported.
+And you don't have to implement inverse kinematics yourself, because this control framework doesn't require it.
+
 * Task space control of PR2.                   
 [![](http://img.youtube.com/vi/7pHPHKFTwZs/0.jpg)](https://www.youtube.com/watch?v=7pHPHKFTwZs)
 
@@ -36,3 +41,4 @@ Reference : [The operational space framework](http://cs.stanford.edu/group/manip
 
 * Task space control of 11 DOF manipulator.   
 [![](http://img.youtube.com/vi/oKqCsFAzx4k/0.jpg)](https://www.youtube.com/watch?v=oKqCsFAzx4k)
+
