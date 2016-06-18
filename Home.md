@@ -1,5 +1,5 @@
 # ahl_wbc wiki
-When you control a robot with many joints, it's hard to compute a desired angle/torque set of joints.
+When you control a robot with many joints, it's hard to compute a desired angle/torque set of joints.<br>
 That's why I developed this package.
 ahl_wbc computes a desired angle/torque set, given a desired position/orientation of a robot's fingertip.
 
