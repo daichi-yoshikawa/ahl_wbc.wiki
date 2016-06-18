@@ -1,6 +1,7 @@
 # ahl_wbc wiki
 When you control a robot with many joints, it's hard to compute a desired angle/torque set of joints.<br>
-That's why I developed this package.
+Traditional approach is inverse kinematics(IK), which is a geometric solution.<br>
+IK-based control is still good, but here is a different approach, whole body control.<br>
 ahl_wbc computes a desired angle/torque set, given a desired position/orientation of a robot's fingertip.
 
 ## What is Whole Body Control ?
@@ -45,3 +46,8 @@ Here are demo videos.
 * Task space control of 11 DOF manipulator.   
 [![](http://img.youtube.com/vi/oKqCsFAzx4k/0.jpg)](https://www.youtube.com/watch?v=oKqCsFAzx4k)
 
+## Prerequisites
+* [Ubuntu 14.04 LTS](http://www.ubuntu.com/download)
+* [ROS](http://wiki.ros.org/) [Indigo](http://wiki.ros.org/indigo/Installation), [Jade](http://wiki.ros.org/jade/Installation) (Jade is preferable)
+* [Gazebo 5.0](http://gazebosim.org/) or later
+* [ros-control](http://wiki.ros.org/ros_control) and [ros-controllers](http://wiki.ros.org/ros_controllers) (for gazebo simulation)
