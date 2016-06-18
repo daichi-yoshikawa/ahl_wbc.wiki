@@ -28,8 +28,11 @@ Reference : [The operational space framework](http://cs.stanford.edu/group/manip
 As mentioned above, ahl_wbc's main feature is to compute a set of desired joint angle/torque, give desired position/orientation of fingertip.
 
 Cool thing is that an arbitrary open-chain manipulator/mobile-manipulator is supported.
-And you don't have to implement inverse kinematics yourself, because this control framework doesn't require it.
+Also, multiple arm can be controlled simultaneously.
+Furthermore, you don't have to implement inverse kinematics(IK) yourself, because this control framework doesn't require it.
 
+You might think it's impossible to control the robot without IK, but we can.
+Here are demo videos.
 * Task space control of PR2.                   
 [![](http://img.youtube.com/vi/7pHPHKFTwZs/0.jpg)](https://www.youtube.com/watch?v=7pHPHKFTwZs)
 
