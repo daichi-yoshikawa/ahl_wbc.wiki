@@ -1,6 +1,6 @@
 # ahl_wbc wiki
 When you control a robot with many joints, it's hard to compute a desired angle/torque set of joints.<br>
-That's why I developed this package.<br>
+That's why I developed this package.
 ahl_wbc computes a desired angle/torque set, given a desired position/orientation of a robot's fingertip.
 
 ## What is Whole Body Control ?
@@ -27,11 +27,11 @@ Reference : [The operational space framework](http://cs.stanford.edu/group/manip
 ## How does it work ?
 As mentioned above, ahl_wbc's main feature is to compute a set of desired joint angle/torque, give desired position/orientation of fingertip.
 
-Cool thing is that an arbitrary open-chain manipulator/mobile-manipulator is supported.
-Also, multiple arm can be controlled simultaneously.
+Cool thing is that an arbitrary open-chain manipulator/mobile-manipulator is supported.<br>
+Also, multiple arm can be controlled simultaneously.<br>
 Furthermore, you don't have to implement inverse kinematics(IK) yourself, because this control framework doesn't require it.
 
-You might think it's impossible to control the robot without IK, but we can.
+You might think it's impossible to control the robot without IK, but believe me, we can.<br>
 Here are demo videos.
 * Task space control of PR2.                   
 [![](http://img.youtube.com/vi/7pHPHKFTwZs/0.jpg)](https://www.youtube.com/watch?v=7pHPHKFTwZs)
