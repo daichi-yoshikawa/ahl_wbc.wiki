@@ -5,8 +5,8 @@ I always go with [blender](https://www.blender.org/), which is a free software f
 to build a new robot model or modify existing ones.
 
 With blender, you have to ...
-1. Build robot. Do not model all links in one blender file. One file for one link.
-2. Set material to make your robot look cool.
-3. Save the model with extension ".blender".
-4. Export with extension ".dae". This file is used for viewer.
-5. Reduce vertices of the model temporarily and export it with extension ".stl". This file is used for collision detection.
+ 1. Build robot. Do not model all links in one blender file. One file for one link.
+ 2. Set material to make your robot look cool.
+ 3. Save the model with extension ".blender".
+ 4. Export with extension ".dae". This file is used for viewer.
+ 5. Reduce vertices of the model temporarily and export it with extension ".stl". This file is used for collision detection.
