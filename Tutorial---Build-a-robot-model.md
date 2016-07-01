@@ -2,10 +2,11 @@
 
 To enjoy robotic simulation, we need 3D model of a robot.<br>
 I always go with [blender](https://www.blender.org/), which is a free software for 3D modeling,<br>
-to build a new robot or edit an existing robot models.
+to build a new robot model or modify existing ones.
 
 With blender, you have to ...
-* Build robot. To simplify this step, do not model all links in one blender file. One link, one file.
-* Set material to make your robot look cool.
-* Export with extension ".dae".
-* 
+1 Build robot. Do not model all links in one blender file. One file for one link.
+2 Set material to make your robot look cool.
+3 Save the model with extension ".blender".
+4 Export with extension ".dae". This file is used for viewer.
+5 Reduce vertices of the model temporarily and export it with extension ".stl". This file is used for collision detection.
