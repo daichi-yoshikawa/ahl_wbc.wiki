@@ -9,4 +9,4 @@ With blender, you have to ...
  2. Set material to make your robot look cool.
  3. Save the model with extension ".blender".
  4. Export with extension ".dae". This file is used for viewer.
- 5. Reduce vertices of the model temporarily and export it with extension ".stl". This file is used for collision detection.
+ 5. Reduce vertices of the model temporarily and export it with extension ".stl". <br>This file is used for collision detection.
